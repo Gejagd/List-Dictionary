@@ -28,3 +28,14 @@ And my second implementation will be using :
 - sort(key=) {For easy sorting the data}
 - in + .lower() {For a flexible searching}
 - logic gate or {For half / partial data update}
+- try-expect {Input Validation}
+
+---
+
+### File Structure
+```
+List-Dictionary/
+├── L5.py           # Fist implementation code
+├── L5A1.py         # Second implementation code
+└── README.md       # Please Read For Better General Understanding
+```
