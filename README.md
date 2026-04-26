@@ -39,3 +39,33 @@ List-Dictionary/
 ├── L5A1.py         # Second implementation code
 └── README.md       # Please Read For Better General Understanding
 ```
+
+### How To Run
+
+1. **Clone & Create Virtual-Environment**:
+- On windows with git-bash:
+```bash
+py -m venv .venv
+```
+- On linux or mac with bash / zsh:
+```bash
+python3 -m venv .venv
+```
+2. **Run code file**:
+- My first implementation:
+```bash
+py L5.py
+```
+- My second implementation:
+```bash
+py L5A1.py
+```
+note: if you're using bash or zsh (linux based OS), to run python you must be more specific like ```python3 (code-file).py``` than windows while it can just ```py (code-file).py```.
+
+---
+
+<div align="center">
+    <b>
+    Made by me. 😊
+    </b>
+</div>
